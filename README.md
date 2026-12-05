@@ -19,11 +19,14 @@
 ```text
 $ whoami
 jcversa — self-hosted systems builder & product engineer.
-46 public repos — 24 finished builds catalogued below, the rest are iterations
-I keep public on purpose, plus 6 empty placeholders I should clean up.
+A curated portfolio of shipped products, active builds, experiments and earlier iterations.
+I keep public work visible on purpose, while distinguishing maintained projects from archives.
 
 $ ls ~/work --sort=finish-rate
-nebula-p/     439 tests · TS strict · one-line idempotent VPS install
+p/            1,123 tests · TS strict · WhatsApp + AI command center
+novay/        Kotlin + Compose · anime streaming and offline downloads
+n-craft/      Bedrock server control panel · RBAC · snapshots · diagnostics
+nebula-p/     439 tests · TS strict · one-line VPS install (earlier generation)
 minen/        MiniCloud — gateway + 7 microservices, one storage volume
 swiftslate/   Android + Windows desktop · 40 languages · release engineering
 file/         full product: Express + React 19, security-modelled, e2e-tested
@@ -45,7 +48,10 @@ Every number on this page is checkable in the repo it links to.
 
 | | Project | One line | Proof of life |
 |---|---|---|---|
-| 🌌 | [**nebula-p**](https://github.com/JCVERSA/nebula-p) | Self-hosted WhatsApp media & AI command center | `439` tests / 47 files · TS `strict` · `manage.sh doctor` |
+| 🌌 | [**p**](https://github.com/JCVERSA/p) | Current Nebula iteration — WhatsApp media, AI agent, multi-bot and React control panel | `1,123` tests · TypeScript strict · CI |
+| 📱 | [**nva**](https://github.com/JCVERSA/nva) | **NoVaY** — Android anime streaming and offline downloads in Kotlin + Compose | VF/VOSTFR catalogue · ExoPlayer · Media3 downloads · playback history |
+| ⛏️ | [**n-craft**](https://github.com/JCVERSA/n-craft) | **Nebula Craft** — private Minecraft Bedrock Dedicated Server control panel | RBAC · snapshots · crash recovery · diagnostics · optional UDP tunnels |
+| 🌌 | [**nebula-p**](https://github.com/JCVERSA/nebula-p) | Earlier Nebula generation, kept as a stable reference | `439` tests / 47 files · TS `strict` · `manage.sh doctor` |
 | ☁️ | [**minen**](https://github.com/JCVERSA/minen) | **MiniCloud** — private cloud suite on one shared VPS volume | gateway + 7 services · JWT cookie auth · AES-256-GCM vault |
 | 🗂️ | [**file**](https://github.com/JCVERSA/file) | Password-protected temp file share + AI file assistant | e2e smoke suite · `timingSafeEqual` auth · traversal-safe FS |
 | ⌨️ | [**swiftslate**](https://github.com/JCVERSA/swiftslate) | System-wide AI text assistant — Android + Windows desktop | R8 + release-signing config · 5 CI workflows · 40 languages |
@@ -85,7 +91,7 @@ Every fix is traced in a **157 KB** download-pipeline audit log (`ANIME_DOWNLOAD
 
 ## 📚 The full catalog
 
-Twenty-four finished builds, grouped by what they actually are.
+A curated set of builds, grouped by what they actually are.
 
 ### 🌐 Self-hosted web products
 
@@ -95,6 +101,7 @@ Twenty-four finished builds, grouped by what they actually are.
 | [**file**](https://github.com/JCVERSA/file) · **File Share + Smopi** | Password-protected temporary file sharing with an AI file-management assistant | 1 293-line `server.ts`, `crypto.timingSafeEqual` on every secret compare, path-traversal-safe resolution, HttpOnly `SameSite=Lax`, `fsd` CLI, `tests/smoke.test.mjs` |
 | [**smopi**](https://github.com/JCVERSA/smopi) | Next iteration of File Share with the Smopi avatar rig baked into the workspace | adds `src/components/smopi/*` + `SmopiWorkspaceView` on top of the `file` codebase |
 | [**air-share**](https://github.com/JCVERSA/air-share) · **AirQR Turbo** | The browser half of AirQR — two machines, no network | offscreen-canvas ring buffer for 0 ms frame swaps, ROI decode on the centre 70 % of the viewfinder, `BarcodeDetector` when available, Web Crypto SHA-256 |
+| [**p**](https://github.com/JCVERSA/p) · **Nebula** | WhatsApp media and AI command center with an autonomous command agent, multi-bot support, media downloaders and a React + Express panel | TypeScript strict, 1,123 tests badge, Node 22+, CI |
 | [**nebula-dashboard**](https://github.com/JCVERSA/nebula-dashboard) | Standalone HTML/Node control surface for the Nebula stack | `dashboard.html` + `server.js`, no build step |
 | [**Pair**](https://github.com/JCVERSA/Pair) | Baileys pairing-session generator served as a tiny web app | `index.html` + `index.js`, self-hostable |
 
@@ -102,6 +109,7 @@ Twenty-four finished builds, grouped by what they actually are.
 
 | Project | What it is | Evidence in the repo |
 |---|---|---|
+| [**NoVaY**](https://github.com/JCVERSA/nva) | Android anime streaming app for VF/VOSTFR with online playback and offline episode downloads | Kotlin + Jetpack Compose · ExoPlayer · Media3 DownloadService · download recovery · offline playback |
 | [**swiftslate**](https://github.com/JCVERSA/swiftslate) | Type `?fix` at the end of any text, in any app, and it gets replaced. Gemini / Groq / any OpenAI-compatible endpoint — plus a **Windows desktop port** in the same repo | 215 files, Jetpack Compose + `desktop/` Python port, 5 workflows (`ci`, `build`, `release`, `desktop-ci`, `preview-comment`), fastlane, AES-256-GCM keystore storage |
 | [**air-sahre-apk**](https://github.com/JCVERSA/air-sahre-apk) · **AirQR** | Kotlin + Compose optical transport: file → animated QR stream → camera → byte-for-byte verified file | Base45 alphanumeric mode, gzip chunking, pre-rendered BitMatrix buffer, CameraX ROI scanning, loopback self-test mode, CI `build.yml` |
 | [**Kitsu**](https://github.com/JCVERSA/Kitsu) | Kotlin anime app (`com.neon.franimeapp`) carried alongside a 55-skill agent toolkit | Gradle app module + `.agents/skills/` library |
@@ -111,6 +119,7 @@ Twenty-four finished builds, grouped by what they actually are.
 
 | Project | What it is | Evidence in the repo |
 |---|---|---|
+| [**n-craft**](https://github.com/JCVERSA/n-craft) · **Nebula Craft** | Private control panel for one Minecraft Bedrock Dedicated Server, running in an existing Linux container | No Docker-in-Docker or database · role-based access · snapshots · crash recovery · local audit log |
 | [**NAMI**](https://github.com/JCVERSA/NAMI) | Debian XRDP + XFCE4 remote desktop in Docker, with a security posture instead of "just expose 3389" | Compose + `.env` pattern, optional Wine/Firefox build args, persistent volume, explicit "trusted network only" notice |
 | [**NIMO**](https://github.com/JCVERSA/NIMO) | Full Ubuntu desktop, in your browser, over noVNC | Single `Dockerfile`, published image, MIT |
 | [**Neon-Space**](https://github.com/JCVERSA/Neon-Space) | Provisioning kit for a fresh box: RDP, Tailscale, user management, cleanup | PowerShell scripts + `rdp.yml` / `chill.yml` workflows |
@@ -147,7 +156,7 @@ Repos where the engineering is in the packaging, not the original code — liste
 
 ## 📜 Archive & earlier iterations
 
-I keep these public instead of deleting them — the lineage is the point, and pretending 46 repos are 46 finished products would be dishonest.
+I keep these public instead of deleting them — the lineage is the point, and pretending every public repository is a finished product would be dishonest.
 
 | Lineage | Repos | What happened |
 |---|---|---|
@@ -229,7 +238,9 @@ I keep these public instead of deleting them — the lineage is the point, and p
      ▸ SwiftSlate: Android + desktop, release-audited, 40 languages
      ▸ shipcheck: auditing other repos for production-readiness
      ▸ AirQR + sonic-bit: offline transports — light and sound
-next ▸ faster Nebula · published releases · more people actually using these tools
+     ▸ NoVaY: Android anime catalogue, playback and offline downloads
+     ▸ Nebula Craft: Bedrock server operations in a private control panel
+next ▸ faster Nebula · polished NoVaY releases · more people actually using these tools
 ```
 
 <div align="center">
