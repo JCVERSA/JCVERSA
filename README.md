@@ -1,9 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:071b24,45:064e4b,100:0f172a&text=JCVERSA&fontColor=e6fffb&fontSize=64&fontAlignY=38&desc=Building%20useful%20software.%20Shipping%20in%20public.&descAlignY=60&descColor=99f6e4&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:071b24,45:064e4b,100:0f172a&text=JCVERSA&font=Michroma&fontColor=e6fffb&fontSize=58&fontAlignY=38&desc=BUILDING%20USEFUL%20SOFTWARE.%20SHIPPING%20IN%20PUBLIC.&descAlignY=62&descSize=14&descColor=99f6e4&animation=fadeIn" />
 
 <a href="https://github.com/JCVERSA">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=700&lines=Android+%C2%B7+Kotlin+%C2%B7+Jetpack+Compose;TypeScript+%C2%B7+React+%C2%B7+Node.js;Self-hosted+tools+%C2%B7+VPS+%C2%B7+Linux;Build.+Test.+Refine.+Ship." alt="Current focus" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=15&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=760&lines=Android+%C2%B7+Kotlin+%C2%B7+Jetpack+Compose;TypeScript+%C2%B7+React+%C2%B7+Node.js;Self-hosted+tools+%C2%B7+VPS+%C2%B7+Linux;Build.+Test.+Refine.+Ship." alt="Current focus" />
 </a>
 
 <br/>
