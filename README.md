@@ -6,6 +6,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=15&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=760&lines=Android+%C2%B7+Kotlin+%C2%B7+Jetpack+Compose;TypeScript+%C2%B7+React+%C2%B7+Node.js;Self-hosted+tools+%C2%B7+VPS+%C2%B7+Linux;Build.+Test.+Refine.+Ship." alt="Current focus" />
 </a>
 
+<img src="./avatar_anim_72frames.gif" width="150" alt="Animated JCVERSA avatar" />
+
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-JCVERSA-0f172a?style=flat-square&logo=github)](https://github.com/JCVERSA)
@@ -28,6 +30,10 @@
 ## Building in public
 
 I build practical software across Android, web platforms and self-hosted infrastructure. I care about the details behind a product: reliable downloads, thoughtful interfaces, security boundaries, low-resource performance and maintainable releases.
+
+<div align="center">
+<img src="./avatar_anim_propre.gif" width="220" alt="Animated avatar" />
+</div>
 
 <table>
 <tr>
@@ -210,6 +216,10 @@ A focused control panel for deploying and maintaining a Minecraft Bedrock server
 <div align="center">
 
 ## Let's build something
+
+<div align="center">
+<img src="./avatar_flow.gif" width="280" alt="Animated flow avatar" />
+</div>
 
 Open to thoughtful collaboration, useful products and open-source work.
 
