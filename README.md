@@ -58,12 +58,12 @@ Useful software over demos
 <tr>
 <td width="50%" valign="top">
 
-### 📱 NoVaY
-**Android anime streaming & offline library**
+### 🔐 Ssh.jc
+**SSH access & file-sharing scripts**
 
-Kotlin and Jetpack Compose app with VF/VOSTFR discovery, ExoPlayer playback, offline episode downloads and playback history.
+Shell installers that set up SSH access through a Cloudflare Tunnel on Ubuntu/Debian, plus a script for temporary public file sharing.
 
-[Open repository →](https://github.com/JCVERSA/nva)
+[Open repository →](https://github.com/JCVERSA/Ssh.jc)
 
 </td>
 <td width="50%" valign="top">
@@ -78,24 +78,14 @@ A self-hosted platform with an AI command agent, multi-bot support, media workfl
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### ⛏️ Nebula Craft
-**Minecraft Bedrock server control panel**
-
-A private dashboard for operating a Bedrock Dedicated Server, with role-based access, snapshots, recovery and diagnostics.
-
-[Open repository →](https://github.com/JCVERSA/n-craft)
-
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### ⌨️ SwiftSlate
-**System-wide AI text assistant**
+**System-wide AI text assistant for Android**
 
-An Android assistant with a Windows desktop port, supporting AI-powered text transformations and custom commands.
+Type a trigger like `?fix` at the end of text in any app and it gets replaced instantly. Supports Gemini, Groq and OpenAI-compatible endpoints.
 
-[Open repository →](https://github.com/JCVERSA/swiftslate)
+[Open repository →](https://github.com/JCVERSA/swiftslate-ng)
 
 </td>
 </tr>
@@ -121,30 +111,30 @@ A self-hosted command center designed for real-world use: media processing, AI w
 </tr>
 <tr>
 <td width="50%" valign="middle">
-<a href="https://github.com/JCVERSA/nva">
-<img src="https://opengraph.githubassets.com/1/JCVERSA/nva" width="100%" alt="NoVaY repository preview"/>
+<a href="https://github.com/JCVERSA/Ssh.jc">
+<img src="https://opengraph.githubassets.com/1/JCVERSA/Ssh.jc" width="100%" alt="Ssh.jc repository preview"/>
 </a>
 </td>
 <td width="50%" valign="middle">
-<h3>NoVaY — Android</h3>
-An anime-focused Android experience built around discovery, playback and offline access.
+<h3>Ssh.jc — SSH &amp; file sharing</h3>
+Installer scripts for SSH access through Cloudflare Tunnel and quick temporary file sharing.
 
-<strong>Kotlin · Jetpack Compose · Media3</strong><br/><br/>
-<a href="https://github.com/JCVERSA/nva">View project →</a>
+<strong>Shell · OpenSSH · Cloudflare Tunnel</strong><br/><br/>
+<a href="https://github.com/JCVERSA/Ssh.jc">View project →</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="middle">
-<a href="https://github.com/JCVERSA/n-craft">
-<img src="https://opengraph.githubassets.com/1/JCVERSA/n-craft" width="100%" alt="Nebula Craft repository preview"/>
+<a href="https://github.com/JCVERSA/swiftslate-ng">
+<img src="https://opengraph.githubassets.com/1/JCVERSA/swiftslate-ng" width="100%" alt="SwiftSlate repository preview"/>
 </a>
 </td>
 <td width="50%" valign="middle">
-<h3>Nebula Craft — Bedrock operations</h3>
-A focused control panel for deploying and maintaining a Minecraft Bedrock server inside an existing Linux environment.
+<h3>SwiftSlate — Android assistant</h3>
+A system-wide AI text assistant for Android. It rewrites or fixes text in place, using Gemini, Groq or OpenAI-compatible providers.
 
-<strong>Node.js · Linux · Minecraft Bedrock</strong><br/><br/>
-<a href="https://github.com/JCVERSA/n-craft">View project →</a>
+<strong>Kotlin · Android · Gemini</strong><br/><br/>
+<a href="https://github.com/JCVERSA/swiftslate-ng">View project →</a>
 </td>
 </tr>
 </table>
@@ -175,7 +165,7 @@ A focused control panel for deploying and maintaining a Minecraft Bedrock server
 <img src="https://img.shields.io/github/stars/JCVERSA?affiliations=OWNER%2CCOLLABORATOR&label=Stars&style=for-the-badge&color=0f766e" alt="Stars"/>
 </td>
 <td align="center" width="25%">
-<img src="https://img.shields.io/badge/Current%20focus-4%20projects-0f766e?style=for-the-badge" alt="Current projects"/>
+<img src="https://img.shields.io/badge/Current%20focus-3%20projects-0f766e?style=for-the-badge" alt="Current projects"/>
 </td>
 <td align="center" width="25%">
 <img src="https://img.shields.io/badge/Style-Build%20in%20public-0f766e?style=for-the-badge" alt="Build in public"/>
