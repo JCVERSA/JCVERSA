@@ -11,17 +11,17 @@
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-JCVERSA-0f172a?style=flat-square&logo=github)](https://github.com/JCVERSA)
-[![Projects](https://img.shields.io/badge/Focus-Product%20Engineering-0f766e?style=flat-square)](#-building-in-public)
-[![Open source](https://img.shields.io/badge/Building-Open%20Source-115e59?style=flat-square)](#-featured-work)
+[![Projects](https://img.shields.io/badge/Focus-Product%20Engineering-0f766e?style=flat-square)](#building-in-public)
+[![Open source](https://img.shields.io/badge/Building-Open%20Source-115e59?style=flat-square)](#featured-work)
 
 <br/>
 
-<a href="#-building-in-public">Building in public</a> ·
-<a href="#-what-im-shipping">What I'm shipping</a> ·
-<a href="#-featured-work">Featured work</a> ·
-<a href="#-profile-signal">Profile signal</a> ·
-<a href="#-stack">Stack</a> ·
-<a href="#-activity">Activity</a>
+<a href="#building-in-public">Building in public</a> ·
+<a href="#what-im-shipping">What I'm shipping</a> ·
+<a href="#featured-work">Featured work</a> ·
+<a href="#profile-signal">Profile signal</a> ·
+<a href="#stack">Stack</a> ·
+<a href="#activity">Activity</a>
 
 </div>
 
@@ -73,7 +73,7 @@ Kotlin and Jetpack Compose app with VF/VOSTFR discovery, ExoPlayer playback, off
 
 A self-hosted platform with an AI command agent, multi-bot support, media workflows and a React control panel.
 
-[Open repository →](https://github.com/JCVERSA/p)
+[Open repository →](https://github.com/JCVERSA/nebula-p)
 
 </td>
 </tr>
@@ -107,8 +107,8 @@ An Android assistant with a Windows desktop port, supporting AI-powered text tra
 <table>
 <tr>
 <td width="50%" valign="middle">
-<a href="https://github.com/JCVERSA/p">
-<img src="https://opengraph.githubassets.com/1/JCVERSA/p" width="100%" alt="Nebula repository preview"/>
+<a href="https://github.com/JCVERSA/nebula-p">
+<img src="https://opengraph.githubassets.com/1/JCVERSA/nebula-p" width="100%" alt="Nebula repository preview"/>
 </a>
 </td>
 <td width="50%" valign="middle">
@@ -116,7 +116,7 @@ An Android assistant with a Windows desktop port, supporting AI-powered text tra
 A self-hosted command center designed for real-world use: media processing, AI workflows, multi-bot operation and a web panel.
 
 <strong>TypeScript · React · Node.js · Baileys</strong><br/><br/>
-<a href="https://github.com/JCVERSA/p">View project →</a>
+<a href="https://github.com/JCVERSA/nebula-p">View project →</a>
 </td>
 </tr>
 <tr>
@@ -204,8 +204,6 @@ A focused control panel for deploying and maintaining a Minecraft Bedrock server
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JCVERSA&bg_color=071b24&color=99f6e4&line=14b8a6&point=5eead4&area=true&hide_border=true" alt="Contribution activity graph"/>
-
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=JCVERSA&show_icons=true&hide_border=true&bg_color=071b24&title_color=5eead4&icon_color=2dd4bf&text_color=e2e8f0" alt="GitHub statistics"/>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JCVERSA&layout=compact&hide_border=true&bg_color=071b24&title_color=5eead4&text_color=e2e8f0" alt="Most used languages"/>
 
@@ -223,7 +221,7 @@ A focused control panel for deploying and maintaining a Minecraft Bedrock server
 
 Open to thoughtful collaboration, useful products and open-source work.
 
-[![GitHub](https://img.shields.io/badge/Explore_my_work- JCVERSA-0f766e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JCVERSA?tab=repositories)
+[![GitHub](https://img.shields.io/badge/Explore_my_work-JCVERSA-0f766e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JCVERSA?tab=repositories)
 
 <br/>
 
