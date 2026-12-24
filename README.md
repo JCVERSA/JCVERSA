@@ -58,43 +58,57 @@ Useful software over demos
 <tr>
 <td width="50%" valign="middle">
 <a href="https://github.com/JCVERSA/nebula-p">
-<img src="https://opengraph.githubassets.com/1/JCVERSA/nebula-p" width="100%" alt="Nebula repository preview"/>
+<img src="https://opengraph.githubassets.com/1/JCVERSA/nebula-p" width="100%" alt="nebula-p repository preview"/>
 </a>
 </td>
 <td width="50%" valign="middle">
 <h3>Nebula — WhatsApp + AI</h3>
-A self-hosted command center designed for real-world use: media processing, AI workflows, multi-bot operation and a web panel.
+A self-hosted command center with an AI agent, multi-bot management, media workflows and a web panel.
 
-<strong>TypeScript · React · Node.js · Baileys</strong><br/><br/>
+<strong>TypeScript · React · Node.js</strong><br/><br/>
 <a href="https://github.com/JCVERSA/nebula-p">View project →</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="middle">
-<a href="https://github.com/JCVERSA/Ssh.jc">
-<img src="https://opengraph.githubassets.com/1/JCVERSA/Ssh.jc" width="100%" alt="Ssh.jc repository preview"/>
+<a href="https://github.com/JCVERSA/ncrafto">
+<img src="https://opengraph.githubassets.com/1/JCVERSA/ncrafto" width="100%" alt="ncrafto repository preview"/>
 </a>
 </td>
 <td width="50%" valign="middle">
-<h3>Ssh.jc — SSH &amp; file sharing</h3>
-Installer scripts for SSH access through Cloudflare Tunnel and quick temporary file sharing.
+<h3>ncrafto — Minecraft Bedrock panel</h3>
+A private control panel to deploy and operate a Bedrock Dedicated Server from a Linux container.
 
-<strong>Shell · OpenSSH · Cloudflare Tunnel</strong><br/><br/>
-<a href="https://github.com/JCVERSA/Ssh.jc">View project →</a>
+<strong>TypeScript · Linux</strong><br/><br/>
+<a href="https://github.com/JCVERSA/ncrafto">View project →</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="middle">
-<a href="https://github.com/JCVERSA/swiftslate-ng">
-<img src="https://opengraph.githubassets.com/1/JCVERSA/swiftslate-ng" width="100%" alt="SwiftSlate repository preview"/>
+<a href="https://github.com/JCVERSA/aternos-afk-bot">
+<img src="https://opengraph.githubassets.com/1/JCVERSA/aternos-afk-bot" width="100%" alt="aternos-afk-bot repository preview"/>
+</a>
+</td>
+<td width="50%" valign="middle">
+<h3>Aternos AFK Bot</h3>
+A Minecraft AFK bot for Aternos servers, with a CLI and a local web panel.
+
+<strong>JavaScript · Node.js</strong><br/><br/>
+<a href="https://github.com/JCVERSA/aternos-afk-bot">View project →</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="middle">
+<a href="https://github.com/JCVERSA/swiftslate">
+<img src="https://opengraph.githubassets.com/1/JCVERSA/swiftslate" width="100%" alt="swiftslate repository preview"/>
 </a>
 </td>
 <td width="50%" valign="middle">
 <h3>SwiftSlate — Android assistant</h3>
-A system-wide AI text assistant for Android. It rewrites or fixes text in place, using Gemini, Groq or OpenAI-compatible providers.
+A system-wide AI text assistant that rewrites or fixes text in place.
 
 <strong>Kotlin · Android · Gemini</strong><br/><br/>
-<a href="https://github.com/JCVERSA/swiftslate-ng">View project →</a>
+<a href="https://github.com/JCVERSA/swiftslate">View project →</a>
 </td>
 </tr>
 </table>
@@ -104,11 +118,9 @@ A system-wide AI text assistant for Android. It rewrites or fixes text in place,
 
 | Project | Description | Technologies |
 |---|---|---|
-| [**minen**](https://github.com/JCVERSA/minen) | MiniCloud gateway and microservices | TypeScript · Node.js |
-| [**n-craft**](https://github.com/JCVERSA/n-craft) | Crafting Minecraft Bedrock servers | TypeScript |
-| [**aternos-afk-bot**](https://github.com/JCVERSA/aternos-afk-bot) | Minecraft AFK bot with a CLI and local web panel | JavaScript |
-| [**novayclient**](https://github.com/JCVERSA/novayclient) | A first Minecraft client | Minecraft |
-| [**ssh.jcGUI**](https://github.com/JCVERSA/ssh.jcGUI) | Interface for SSH tunnels | SSH |
+| [**Ssh.jc**](https://github.com/JCVERSA/Ssh.jc) | SSH access through Cloudflare Tunnel and temporary file sharing | Shell |
+| [**debian-linux-main**](https://github.com/JCVERSA/debian-linux-main) | Educational Debian web terminal on Railway | Docker |
+| [**ssh.jcGUI**](https://github.com/JCVERSA/ssh.jcGUI) | Interface for SSH tunnels | TypeScript |
 
 [Explore all repositories →](https://github.com/JCVERSA?tab=repositories)
 
