@@ -16,10 +16,9 @@
 
 <br/>
 
-<a href="#building-in-public">Building in public</a> ·
-<a href="#what-im-shipping">What I'm shipping</a> ·
+<a href="#building-in-public">About</a> ·
 <a href="#featured-work">Featured work</a> ·
-<a href="#profile-signal">Profile signal</a> ·
+<a href="#more-projects">More projects</a> ·
 <a href="#stack">Stack</a> ·
 <a href="#activity">Activity</a>
 
@@ -48,45 +47,6 @@ Small iterations · Tested changes
 <td width="33%" align="center">
 <strong>Principle</strong><br/>
 Useful software over demos
-</td>
-</tr>
-</table>
-
-## What I'm shipping
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔐 Ssh.jc
-**SSH access & file-sharing scripts**
-
-Shell installers that set up SSH access through a Cloudflare Tunnel on Ubuntu/Debian, plus a script for temporary public file sharing.
-
-[Open repository →](https://github.com/JCVERSA/Ssh.jc)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌌 Nebula
-**WhatsApp media & AI command center**
-
-A self-hosted platform with an AI command agent, multi-bot support, media workflows and a React control panel.
-
-[Open repository →](https://github.com/JCVERSA/nebula-p)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### ⌨️ SwiftSlate
-**System-wide AI text assistant for Android**
-
-Type a trigger like `?fix` at the end of text in any app and it gets replaced instantly. Supports Gemini, Groq and OpenAI-compatible endpoints.
-
-[Open repository →](https://github.com/JCVERSA/swiftslate-ng)
-
 </td>
 </tr>
 </table>
@@ -140,39 +100,17 @@ A system-wide AI text assistant for Android. It rewrites or fixes text in place,
 </table>
 </div>
 
-## Selected work
+## More projects
 
 | Project | Description | Technologies |
 |---|---|---|
-| [**shipcheck**](https://github.com/JCVERSA/shipcheck) | CLI audit for repository production-readiness | Python |
-| [**sonic-bit**](https://github.com/JCVERSA/sonic-bit) | Acoustic modem experiments — data over sound | C · TypeScript |
-| [**air-share**](https://github.com/JCVERSA/air-share) | Browser side of an offline QR file-transfer project | TypeScript · Web APIs |
-| [**air-sahre-apk**](https://github.com/JCVERSA/air-sahre-apk) | Android AirQR client | Kotlin · Compose |
 | [**minen**](https://github.com/JCVERSA/minen) | MiniCloud gateway and microservices | TypeScript · Node.js |
-| [**file**](https://github.com/JCVERSA/file) | Temporary file sharing and AI file assistant | TypeScript · React |
+| [**n-craft**](https://github.com/JCVERSA/n-craft) | Crafting Minecraft Bedrock servers | TypeScript |
+| [**aternos-afk-bot**](https://github.com/JCVERSA/aternos-afk-bot) | Minecraft AFK bot with a CLI and local web panel | JavaScript |
+| [**novayclient**](https://github.com/JCVERSA/novayclient) | A first Minecraft client | Minecraft |
+| [**ssh.jcGUI**](https://github.com/JCVERSA/ssh.jcGUI) | Interface for SSH tunnels | SSH |
 
 [Explore all repositories →](https://github.com/JCVERSA?tab=repositories)
-
-## Profile signal
-
-<div align="center">
-<table>
-<tr>
-<td align="center" width="25%">
-<img src="https://img.shields.io/github/followers/JCVERSA?label=Followers&style=for-the-badge&color=0f766e" alt="Followers"/>
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/github/stars/JCVERSA?affiliations=OWNER%2CCOLLABORATOR&label=Stars&style=for-the-badge&color=0f766e" alt="Stars"/>
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/Current%20focus-3%20projects-0f766e?style=for-the-badge" alt="Current projects"/>
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/Style-Build%20in%20public-0f766e?style=for-the-badge" alt="Build in public"/>
-</td>
-</tr>
-</table>
-</div>
 
 ## Stack
 
@@ -180,6 +118,7 @@ A system-wide AI text assistant for Android. It rewrites or fixes text in place,
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
