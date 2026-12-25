@@ -159,7 +159,10 @@ A system-wide AI text assistant that rewrites or fixes text in place.
 ## Let's build something
 
 <div align="center">
-<a href="./jcv_room_scene.svg"><img src="./jcv_room_scene.gif" width="100%" alt="30-second animated ASCII scene of JCVERSA coding at a neon-lit bedroom desk while a small Claude AI companion offers guidance." /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./avatar_jcversa_ascii.dark.svg">
+  <img src="./avatar_jcversa_ascii.svg" width="100%" alt="JCVERSA — NV, Nebula Craft, dotN-Mails and open source" />
+</picture>
 </div>
 
 Open to thoughtful collaboration, useful products and open-source work.
