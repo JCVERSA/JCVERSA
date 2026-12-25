@@ -157,7 +157,7 @@ A system-wide AI text assistant that rewrites or fixes text in place.
 ## Let's build something
 
 <div align="center">
-<img src="./avatar_flow.gif" width="280" alt="Animated flow avatar" />
+<img src="./avatar_flow.gif" width="280" alt="JCVERSA animated Manim motion graphic" />
 </div>
 
 Open to thoughtful collaboration, useful products and open-source work.
