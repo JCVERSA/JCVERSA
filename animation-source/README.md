@@ -10,12 +10,12 @@ The GitHub profile banner `avatar_flow.gif` is a custom animated, front-facing m
 
 ## What it is
 
-A modern laptop seen directly from the front, centred and filling the banner. There are no people, desk props, floating panels or secondary objects. The screen types the profile identity in two stages: `JCVERSA`, then `BUILDING USEFUL SOFTWARE. SHIPPING IN PUBLIC.` A restrained teal glow, metallic chassis, camera, hinge, trackpad and subtle screen texture give the computer a finished hardware look.
+A modern laptop seen directly from the front, centred and filling the banner. The keyboard is fully visible beneath the screen: individual letter keys, a space bar and modifier keys light up and depress in sync with the characters appearing on screen. The screen types `JCVERSA`, then `BUILDING USEFUL SOFTWARE. SHIPPING IN PUBLIC.` A restrained teal glow, metallic chassis, camera, trackpad and subtle screen texture complete the hardware.
 
 ## How it is built
 
 - `anatomy/build-laptop.mjs` writes the standalone HTML/CSS/JavaScript scene.
-- The typewriter loop progressively reveals the exact profile text and resets for a seamless repeat.
+- The typewriter loop progressively reveals the exact profile text while matching keyboard keys illuminate and press down, including the space bar and backspace during the reset.
 - `anatomy/capture-laptop.mjs` captures the 900×308 scene in headless Chrome at 15 FPS.
 - FFmpeg converts the frames to an optimized looping GIF.
 
