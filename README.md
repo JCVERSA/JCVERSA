@@ -159,8 +159,6 @@ A system-wide AI text assistant that rewrites or fixes text in place.
 ## Let's build something
 
 <div align="center">
-<img src="./avatar_flow.gif" width="100%" alt="JCVERSA animated turquoise wordmark on a transparent background" />
-<br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./avatar_jcversa_ascii.dark.svg">
   <img src="./avatar_jcversa_ascii.svg" width="100%" alt="JCVERSA — NV, Nebula Craft, dotN-Mails and open source" />
