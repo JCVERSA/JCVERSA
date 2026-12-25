@@ -2,6 +2,12 @@
 
 The GitHub profile banner `avatar_flow.gif` is now built with **Anatomy**, replacing the previous Manim scene.
 
+## Reusable workflow and research
+
+- Reusable skill: [`skills/github-profile-animation/SKILL.md`](../skills/github-profile-animation/SKILL.md) — workflow, validation checklist, and anti-patterns for future profile animations.
+- bas3line/ascii research: [`docs/research/bas3line-ascii-template-research.md`](../docs/research/bas3line-ascii-template-research.md) — upstream template findings and what was applied to the JCVERSA banner.
+- Layout postmortem: [`docs/research/profile-banner-layout-postmortem.md`](../docs/research/profile-banner-layout-postmortem.md) — why the first layout failed and how to prevent recurrence.
+
 ## What it is
 
 A detailed isometric developer workstation: CRT computer, 58-key keyboard, speaker grille, vents, rocker power switch, and coiled cable. The screen types `ship --with-purpose`; the keycaps depress as characters are entered. The terminal cursor blinks independently.
