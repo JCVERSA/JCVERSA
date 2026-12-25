@@ -8,5 +8,6 @@ This folder contains the framework-free pieces of [wheresryan22/anatomy](https:/
 - `kit/`, `scripts/`, `references/`: upstream geometry/runtime and craft guidance needed to rebuild it.
 - `banner.html`: generated preview.
 
-- `build-datacenter.mjs`: second scene — three-node isometric server rack and animated status/data indicators.
-- `datacenter.html`: generated HTML preview for the second scene.
+- `build-project-tree.mjs`: second scene — real GitHub avatar connected to seven projects in a branching graph.
+- `project-tree.html`: generated HTML preview for the project tree.
+- `jcversa-avatar.png`: public GitHub profile avatar used as the root identity node.

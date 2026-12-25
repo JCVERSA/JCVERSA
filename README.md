@@ -121,6 +121,8 @@ A system-wide AI text assistant that rewrites or fixes text in place.
 | [**Ssh.jc**](https://github.com/JCVERSA/Ssh.jc) | SSH access through Cloudflare Tunnel and temporary file sharing | Shell |
 | [**debian-linux-main**](https://github.com/JCVERSA/debian-linux-main) | Educational Debian web terminal on Railway | Docker |
 | [**ssh.jcGUI**](https://github.com/JCVERSA/ssh.jcGUI) | Interface for SSH tunnels | TypeScript |
+| [**NV**](https://github.com/JCVERSA/NV) | Anime and media companion bot | TypeScript |
+| [**Noteflow**](https://github.com/JCVERSA/Noteflow) | Notes and productivity project | — |
 
 [Explore all repositories →](https://github.com/JCVERSA?tab=repositories)
 
@@ -159,7 +161,7 @@ A system-wide AI text assistant that rewrites or fixes text in place.
 <div align="center">
 <img src="./avatar_flow.gif" width="100%" alt="JCVERSA Anatomy isometric workstation banner" />
 <br>
-<img src="./avatar_infrastructure.gif" width="100%" alt="JCVERSA Anatomy animated three-node server rack" />
+<img src="./avatar_infrastructure.gif" width="100%" alt="JCVERSA project tree — profile identity connected to seven projects" />
 </div>
 
 Open to thoughtful collaboration, useful products and open-source work.
