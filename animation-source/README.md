@@ -39,23 +39,3 @@ Serve `animation-source/anatomy/` on port 8091 before running the capture comman
 ## Upstream and license
 
 The isometric SVG kit, craft workflow, and adapted desk-computer example are from [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy), upstream revision `1482e8469b0a9e0d8cc18ea2740a01423d29ae80`. Anatomy is MIT-licensed; its original `LICENSE`, `SKILL.md`, required kit files, inline runtime, and relevant craft/motion references are retained in this folder. The banner composition, profile copy, JCVERSA terminal text, and GIF capture pipeline are project adaptations.
-
-
-## Second animation: connected project tree
-
-`avatar_infrastructure.gif` is the second Anatomy-built scene, kept alongside the workstation banner. It uses the real public GitHub profile avatar as the root node, then branches into seven actual repositories: Nebula-P, ncrafto, NV, SwiftSlate, Aternos Bot, Ssh.jc and Noteflow. Animated pulses travel down the connections to give the project ecosystem a living family-tree / connect-UI feel.
-
-- Source: `animation-source/anatomy/build-project-tree.mjs`
-- Generated HTML: `animation-source/anatomy/project-tree.html`
-- Output: `avatar_infrastructure.gif` (900×308, 75 frames)
-- Motion timing: 5.0-second visual cycle captured through the full cycle boundary to keep the loop seam subtle.
-
-Rebuild the second scene with:
-
-```bash
-node animation-source/anatomy/build-project-tree.mjs
-node animation-source/anatomy/capture-loop.mjs http://127.0.0.1:8094/project-tree.html anatomy-tree-renders/frames 5
-ffmpeg -y -framerate 15 -i anatomy-tree-renders/frames/frame-%04d.png \
-  -vf "fps=15,scale=900:-1:flags=lanczos,split[s0][s1];[s0]palettegen=max_colors=80:stats_mode=diff[p];[s1][p]paletteuse=dither=bayer:bayer_scale=3" \
-  -loop 0 avatar_infrastructure.gif
-```
