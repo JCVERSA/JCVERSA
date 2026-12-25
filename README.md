@@ -162,6 +162,8 @@ A system-wide AI text assistant that rewrites or fixes text in place.
 <img src="./avatar_flow.gif" width="100%" alt="JCVERSA Anatomy isometric workstation banner" />
 <br>
 <img src="./avatar_infrastructure.gif" width="100%" alt="JCVERSA project tree — profile identity connected to seven projects" />
+<br>
+<img src="./avatar_jcversa_ascii.svg" width="100%" alt="JCVERSA ASCII animated network connecting seven projects" />
 </div>
 
 Open to thoughtful collaboration, useful products and open-source work.
