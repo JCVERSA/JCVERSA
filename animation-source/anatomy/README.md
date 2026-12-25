@@ -7,3 +7,6 @@ This folder contains the framework-free pieces of [wheresryan22/anatomy](https:/
 - `capture-loop.mjs`: records browser frames through Chrome DevTools Protocol.
 - `kit/`, `scripts/`, `references/`: upstream geometry/runtime and craft guidance needed to rebuild it.
 - `banner.html`: generated preview.
+
+- `build-datacenter.mjs`: second scene — three-node isometric server rack and animated status/data indicators.
+- `datacenter.html`: generated HTML preview for the second scene.

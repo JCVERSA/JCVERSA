@@ -33,3 +33,23 @@ Serve `animation-source/anatomy/` on port 8091 before running the capture comman
 ## Upstream and license
 
 The isometric SVG kit, craft workflow, and adapted desk-computer example are from [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy), upstream revision `1482e8469b0a9e0d8cc18ea2740a01423d29ae80`. Anatomy is MIT-licensed; its original `LICENSE`, `SKILL.md`, required kit files, inline runtime, and relevant craft/motion references are retained in this folder. The banner composition, profile copy, JCVERSA terminal text, and GIF capture pipeline are project adaptations.
+
+
+## Second animation: infrastructure stack
+
+`avatar_infrastructure.gif` is a separate Anatomy-built scene, kept alongside the workstation banner. It depicts a three-node server rack, ventilation, status LEDs and a small network switch. The front status lights pulse and data traces flow along the rack.
+
+- Source: `animation-source/anatomy/build-datacenter.mjs`
+- Generated HTML: `animation-source/anatomy/datacenter.html`
+- Output: `avatar_infrastructure.gif` (900×308, 76 frames)
+- Motion timing: 5.0-second visual cycle captured through the full cycle boundary to keep the loop seam subtle.
+
+Rebuild the second scene with:
+
+```bash
+node animation-source/anatomy/build-datacenter.mjs
+node animation-source/anatomy/capture-loop.mjs http://127.0.0.1:8092/datacenter.html anatomy-renders-second/frames 5.0666667
+ffmpeg -y -framerate 15 -i anatomy-renders-second/frames/frame-%04d.png \
+  -vf "fps=15,scale=900:-1:flags=lanczos,split[s0][s1];[s0]palettegen=max_colors=96:stats_mode=diff[p];[s1][p]paletteuse=dither=bayer:bayer_scale=3" \
+  -loop 0 avatar_infrastructure.gif
+```
