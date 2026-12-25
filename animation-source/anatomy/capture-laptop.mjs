@@ -14,7 +14,7 @@ try{
  socket=new WebSocket(target.webSocketDebuggerUrl);await new Promise((resolve,reject)=>{socket.addEventListener('open',resolve,{once:true});socket.addEventListener('error',reject,{once:true})});
  let id=0;const pending=new Map();socket.addEventListener('message',e=>{const m=JSON.parse(e.data);if(m.id&&pending.has(m.id)){const p=pending.get(m.id);pending.delete(m.id);m.error?p.reject(Error(m.error.message)):p.resolve(m.result)}});
  const call=(method,params={})=>new Promise((resolve,reject)=>{const n=++id;pending.set(n,{resolve,reject});socket.send(JSON.stringify({id:n,method,params}))});
- await call('Page.enable');await call('Emulation.setDeviceMetricsOverride',{width:900,height:308,deviceScaleFactor:1,mobile:false});await call('Page.navigate',{url});await sleep(900);
- const total=Math.round(seconds*fps);for(let i=0;i<total;i++){const shot=await call('Page.captureScreenshot',{format:'png',fromSurface:true,captureBeyondViewport:false});writeFileSync(`${out}/frame-${String(i).padStart(4,'0')}.png`,Buffer.from(shot.data,'base64'));await sleep(1000/fps)}
+ await call('Page.enable');await call('Emulation.setDeviceMetricsOverride',{width:900,height:308,deviceScaleFactor:1,mobile:false});await call('Emulation.setDefaultBackgroundColorOverride',{color:{r:0,g:0,b:0,a:0}});await call('Page.navigate',{url});await sleep(900);
+ const total=Math.round(seconds*fps);for(let i=0;i<total;i++){const shot=await call('Page.captureScreenshot',{format:'png',fromSurface:true,captureBeyondViewport:false,omitBackground:true});writeFileSync(`${out}/frame-${String(i).padStart(4,'0')}.png`,Buffer.from(shot.data,'base64'));await sleep(1000/fps)}
  console.log(`Captured ${total} frames at ${fps} FPS to ${out}`);
 }finally{try{socket?.close()}catch{}chrome.kill('SIGKILL')}
