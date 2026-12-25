@@ -21,7 +21,7 @@ Create a deliberate, readable, reliable animation that renders correctly inside 
 ## Preferred workflow
 
 1. **Inspect before editing.** Read the current README, existing asset names, dimensions, source scripts, licenses, and git status. Preserve unrelated working assets.
-2. **Choose a proven composition.** Prefer a documented upstream template or helper over hand-positioning many ASCII/ SVG fragments. For the bas3line/ascii project, use its documented `bannerSvg()` template API as the starting point.
+2. **Choose the right upstream abstraction.** For a typographic logo or short title, use bas3line/ascii's documented `bannerSvg()` helper. For an original multi-object scene, create a custom `piece()` with `ascii.rest/kit` drawing primitives, then export it with `svg()` from `ascii.rest/svg`. Do not force a full room or character scene into a wordmark banner.
 3. **Keep hierarchy simple.** One primary title, one short supporting line, and restrained motion. Avoid packing many labels, nodes, and decorative elements into the same narrow banner.
 4. **Separate themes.** Generate a light and dark variant from the same composition and content. Change only palette/contrast unless the design requires otherwise.
 5. **Generate deterministically.** Keep a reproducible source script and document the exact command, dependencies, and output paths. Do not manually patch generated SVG unless that patch is represented in the source generator.
@@ -45,8 +45,9 @@ Create a deliberate, readable, reliable animation that renders correctly inside 
 
 - Upstream: https://github.com/bas3line/ascii
 - Documentation: https://ascii.rest/
-- The project documents `bannerSvg()` as a helper for animated SVG banners. Use the upstream template and documented options rather than recreating its layout by hand.
-- README integration can use a `<picture>` block to select a dark SVG with `prefers-color-scheme: dark` and a light SVG as the fallback.
+- `bannerSvg()` is intended for typographic banners with optional artwork and a tagline.
+- For custom scenes, use `piece()` and primitives from `ascii.rest/kit`, then `svg()` from `ascii.rest/svg` to write a self-contained animated SVG.
+- For scene SVGs, keep the room/background as part of the composition, label the image accessibly, and include a reduced-motion fallback. A theme-aware `<picture>` is still appropriate for separate light and dark assets.
 - Keep the generated SVG self-contained and test it in a browser; README rendering behavior is not fully represented by inspecting the source alone.
 
 ## Required completion report
