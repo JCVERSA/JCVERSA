@@ -1,30 +1,35 @@
-# JCVERSA profile animation
+# JCVERSA profile animation — Anatomy edition
 
-The profile banner is authored with **Manim Community Edition** (tested with v0.22.1).
+The GitHub profile banner `avatar_flow.gif` is now built with **Anatomy**, replacing the previous Manim scene.
 
-## Scene structure
+## What it is
 
-- `JCVERSAProfile.construct()` builds the full composition.
-- The left column uses `Text` objects aligned to a shared x-coordinate.
-- The terminal is a `RoundedRectangle` with a single command `Text` and a blinking cursor updater.
-- The right emblem uses two `Ellipse` objects and one `Circle`.
-- A `ValueTracker` drives one satellite around an invisible ellipse with `point_from_proportion()`.
-- The motion is linear over six seconds, so the satellite returns to its starting phase at the loop boundary. The cursor blink and center halo also complete whole cycles.
+A detailed isometric developer workstation: CRT computer, 58-key keyboard, speaker grille, vents, rocker power switch, and coiled cable. The screen types `ship --with-purpose`; the keycaps depress as characters are entered. The terminal cursor blinks independently.
 
-## Render
+## How it is built
 
-From the repository root, with Manim and FFmpeg installed:
+The source follows Anatomy’s framework-free SVG workflow:
+
+1. Build physical solids with the isometric kit (`slabOf`, `cylinder`, `solidSvg`, `lineSvg`).
+2. Fit the camera to the object with `fitProjection` and project parts into SVG.
+3. Keep the illustration static and move only the SVG parts that change.
+4. Drive typing, key travel, and CRT state with a small `requestAnimationFrame` loop and eased state updates.
+5. Render the HTML in headless Chrome and encode a compact looping GIF with FFmpeg.
+
+## Rebuild
+
+Requirements: Node.js 20.10+, Chrome/Chromium, and FFmpeg. The SVG kit itself uses only Node built-ins.
 
 ```bash
-manim -ql --disable_caching --resolution 1200,410 --fps 30 --media_dir /tmp/jcversa-manim animation-source/profile.py JCVERSAProfile
-```
-
-Convert the MP4 to the optimized GitHub GIF:
-
-```bash
-ffmpeg -i /tmp/jcversa-manim/videos/profile/410p30/JCVERSAProfile.mp4 \
-  -vf "fps=20,scale=900:-1:flags=lanczos,split[s0][s1];[s0]palettegen=max_colors=96:stats_mode=diff[p];[s1][p]paletteuse=dither=bayer:bayer_scale=3" \
+node animation-source/anatomy/build-banner.mjs
+node animation-source/anatomy/capture-loop.mjs http://127.0.0.1:8091/banner.html anatomy-renders/frames 4.533333
+ffmpeg -y -framerate 15 -i anatomy-renders/frames/frame-%04d.png \
+  -vf "fps=15,scale=900:-1:flags=lanczos,split[s0][s1];[s0]palettegen=max_colors=96:stats_mode=diff[p];[s1][p]paletteuse=dither=bayer:bayer_scale=3" \
   -loop 0 avatar_flow.gif
 ```
 
-The published README asset is `avatar_flow.gif`. The Python scene is kept here as the editable source.
+Serve `animation-source/anatomy/` on port 8091 before running the capture command (for example, `python3 -m http.server 8091 --directory animation-source/anatomy`).
+
+## Upstream and license
+
+The isometric SVG kit, craft workflow, and adapted desk-computer example are from [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy), upstream revision `1482e8469b0a9e0d8cc18ea2740a01423d29ae80`. Anatomy is MIT-licensed; its original `LICENSE`, `SKILL.md`, required kit files, inline runtime, and relevant craft/motion references are retained in this folder. The banner composition, profile copy, JCVERSA terminal text, and GIF capture pipeline are project adaptations.
