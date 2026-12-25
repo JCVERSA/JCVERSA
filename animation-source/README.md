@@ -1,6 +1,6 @@
-# JCVERSA profile animation — Anatomy edition
+# JCVERSA profile animation — laptop edition
 
-The GitHub profile banner `avatar_flow.gif` is now built with **Anatomy**, replacing the previous Manim scene.
+The GitHub profile banner `avatar_flow.gif` is a custom animated, front-facing modern laptop. The laptop is the only subject; its screen types the exact profile copy `JCVERSA` and `BUILDING USEFUL SOFTWARE. SHIPPING IN PUBLIC.`
 
 ## Reusable workflow and research
 
@@ -10,32 +10,28 @@ The GitHub profile banner `avatar_flow.gif` is now built with **Anatomy**, repla
 
 ## What it is
 
-A detailed isometric developer workstation: CRT computer, 58-key keyboard, speaker grille, vents, rocker power switch, and coiled cable. The screen types `ship --with-purpose`; the keycaps depress as characters are entered. The terminal cursor blinks independently.
+A modern laptop seen directly from the front, centred and filling the banner. There are no people, desk props, floating panels or secondary objects. The screen types the profile identity in two stages: `JCVERSA`, then `BUILDING USEFUL SOFTWARE. SHIPPING IN PUBLIC.` A restrained teal glow, metallic chassis, camera, hinge, trackpad and subtle screen texture give the computer a finished hardware look.
 
 ## How it is built
 
-The source follows Anatomy’s framework-free SVG workflow:
-
-1. Build physical solids with the isometric kit (`slabOf`, `cylinder`, `solidSvg`, `lineSvg`).
-2. Fit the camera to the object with `fitProjection` and project parts into SVG.
-3. Keep the illustration static and move only the SVG parts that change.
-4. Drive typing, key travel, and CRT state with a small `requestAnimationFrame` loop and eased state updates.
-5. Render the HTML in headless Chrome and encode a compact looping GIF with FFmpeg.
+- `anatomy/build-laptop.mjs` writes the standalone HTML/CSS/JavaScript scene.
+- The typewriter loop progressively reveals the exact profile text and resets for a seamless repeat.
+- `anatomy/capture-laptop.mjs` captures the 900×308 scene in headless Chrome at 15 FPS.
+- FFmpeg converts the frames to an optimized looping GIF.
 
 ## Rebuild
 
-Requirements: Node.js 20.10+, Chrome/Chromium, and FFmpeg. The SVG kit itself uses only Node built-ins.
+Requirements: Node.js, Chrome/Chromium, Python 3 and FFmpeg.
 
 ```bash
-node animation-source/anatomy/build-banner.mjs
-node animation-source/anatomy/capture-loop.mjs http://127.0.0.1:8091/banner.html anatomy-renders/frames 4.533333
-ffmpeg -y -framerate 15 -i anatomy-renders/frames/frame-%04d.png \
-  -vf "fps=15,scale=900:-1:flags=lanczos,split[s0][s1];[s0]palettegen=max_colors=80:stats_mode=diff[p];[s1][p]paletteuse=dither=bayer:bayer_scale=3" \
+node animation-source/anatomy/build-laptop.mjs
+python3 -m http.server 8091 --directory animation-source/anatomy
+node animation-source/anatomy/capture-laptop.mjs http://127.0.0.1:8091/laptop-banner.html anatomy-renders/laptop-frames 8
+ffmpeg -y -framerate 15 -i anatomy-renders/laptop-frames/frame-%04d.png \
+  -vf "fps=15,scale=900:308:flags=lanczos,split[s0][s1];[s0]palettegen=max_colors=96:stats_mode=diff[p];[s1][p]paletteuse=dither=bayer:bayer_scale=3" \
   -loop 0 avatar_flow.gif
 ```
 
-Serve `animation-source/anatomy/` on port 8091 before running the capture command (for example, `python3 -m http.server 8091 --directory animation-source/anatomy`).
-
 ## Upstream and license
 
-The isometric SVG kit, craft workflow, and adapted desk-computer example are from [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy), upstream revision `1482e8469b0a9e0d8cc18ea2740a01423d29ae80`. Anatomy is MIT-licensed; its original `LICENSE`, `SKILL.md`, required kit files, inline runtime, and relevant craft/motion references are retained in this folder. The banner composition, profile copy, JCVERSA terminal text, and GIF capture pipeline are project adaptations.
+The current laptop banner is a standalone HTML/CSS/JavaScript composition and does not use the previous isometric Anatomy scene. The Anatomy source, license and references remain in this folder as retained project history; they are not part of the current laptop render.
